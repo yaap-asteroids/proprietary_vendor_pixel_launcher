@@ -1,0 +1,8 @@
+# Extracted from blazer-ota-cp2a.260605.012
+
+# Launcher
+system_ext/priv-app/NexusLauncherRelease/NexusLauncherRelease.apk;OVERRIDES=Launcher3,Launcher3QuickStep,TrebuchetQuickStep;PRESIGNED
+
+# Weather
+product/priv-app/WeatherPixelPrebuilt_10006113/WeatherPixelPrebuilt_10006113.apk;PRESIGNED
+product/etc/default-permissions/default-permissions_pixelweather.xml

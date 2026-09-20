@@ -1,0 +1,4 @@
+# Extracted from rango-ota-cp2a.260605.012
+
+# Launcher-Tablet
+system_ext/priv-app/NexusLauncherRelease/NexusLauncherRelease.apk:system_ext/priv-app/NexusLauncherRelease/NexusLauncherReleaseTablet.apk;OVERRIDES=Launcher3,Launcher3QuickStep,TrebuchetQuickStep,NexusLauncherRelease;PRESIGNED|e64da4908aefd9dfc65d50319f7d242ed694f652
